@@ -38,9 +38,9 @@ Output: ["h","a","n","n","a","H"]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms (beats 100.00%)  
+**Runtime:** 4 ms (beats 17.64%)  
 **Memory:** 23.5 MB (beats 42.31%)  
-**Submitted:** 2026-12-25T15:08:23.896Z  
+**Submitted:** 2026-12-25T15:12:17.806Z  
 
 ```py
 class Solution:
@@ -48,7 +48,13 @@ class Solution:
         """
         Do not return anything, modify s in-place instead.
         """
-        s.reverse()
+        i = 0
+        j = len(s)-1
+
+        while i <j:
+            s[i],s[j]= s[j],s[i]
+            i +=1
+            j -=1
         return s
         
 ```
